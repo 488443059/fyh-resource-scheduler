@@ -170,6 +170,7 @@ public class GenericIndexBuilder<T> {
                         applyOperator(integers, tokenBitmap, filter.getSubOperatorType());
                     }
                 }
+                bitmap = integers;
             } else if (filter.getType() == FilterType.RANGE) {
                 bitmap = queryRange(filter.getDimension(), filter.getMinValue(), filter.getMaxValue());
             } else {
