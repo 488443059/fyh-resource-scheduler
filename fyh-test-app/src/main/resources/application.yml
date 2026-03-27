@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: fyh-test-app
+  data:
+    redis:
+      host: localhost
+      port: 6380
+      database: 0
+
+fyh:
+  scheduler:
+    distributed-distinct-enabled: false
+    id-storage-time: 7
+    refresh-local-distinct-time: 60
+    read-lock-timeout: 5
+    write-lock-timeout: 20
+    lua-batch-size: 1000
+    lua-max-batches: 5
+
+logging:
+  level:
+    io.github.fyh: DEBUG
+    org.springframework.data.redis: DEBUG
